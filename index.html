@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segredo da Insulina</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <main class="app-container">
+        <!-- Header (Shared among steps) -->
+        <header class="app-header" id="app-header" style="display: none;">
+            <button class="back-btn" id="back-btn" aria-label="Voltar" style="visibility: hidden;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <div class="logo-container">
+                <img src="./assets/images/logos/logo.png" alt="Segredo da Insulina Logo Placeholder" class="logo">
+            </div>
+            <div class="header-spacer" id="header-spacer"></div>
+        </header>
+
+        <!-- Progress Bar (Shared) -->
+        <div class="progress-container" id="progress-container" style="display: none;">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill" style="width: 10%;"></div>
+            </div>
+        </div>
+
+        <!-- Step 1: VSL / Landing Page -->
+        <section class="step active" id="step-1">
+            <div class="logo-container" style="margin-top: 20px; margin-bottom: 20px;">
+                <img src="./assets/images/logos/logo.png" alt="Segredo da Insulina Logo Placeholder" class="logo">
+            </div>
+
+            <div class="result-header">
+                <h1 class="result-headline">AS MULHERES ACIMA DE 40 ESTÃO TROCANDO O <span class="highlight">OZEMPIC</span> POR ESSA MISTURA DE <span class="highlight">R$5</span></h1>
+                <p class="result-subheadline">Veja os resultados já nos primeiros dias.</p>
+            </div>
+
+            <div class="comparison-container">
+                <div class="comparison-item before">
+                    <img src="./assets/images/result/before.jpg" alt="Antes" class="comp-img">
+                    <div class="comp-badge badge-brown">ANTES</div>
+                </div>
+                
+                <div class="comparison-divider">
+                    <div class="arrow-circle">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </div>
+                    <div class="loss-badge">-12kg</div>
+                    <div class="time-badge">em 21 dias</div>
+                </div>
+
+                <div class="comparison-item after">
+                    <img src="./assets/images/result/after.jpg" alt="Depois" class="comp-img">
+                    <div class="comp-badge badge-green">DEPOIS</div>
+                </div>
+            </div>
+
+            <div class="social-proof">
+                <p><span class="highlight-green">+12.847 mulheres</span> já descobriram a versão certa para o seu corpo</p>
+            </div>
+
+            <div class="action-container cta-container">
+                <button class="btn-cta" id="btn-start-quiz" data-next="step-2" data-progress="10">QUERO DESCOBRIR MINHA VERSÃO</button>
+            </div>
+
+            <div class="trust-footer">
+                <span>✓ 100% gratuito</span>
+                <span class="dot">·</span>
+                <span>✓ Resultado na hora</span>
+                <span class="dot">·</span>
+                <span>✓ 100% natural</span>
+            </div>
+        </section>
+
+        <!-- Step 2: Idade -->
+        <section class="step" id="step-2">
+            <h1 class="question-title">Qual a sua idade?</h1>
+            <div class="options-list">
+                <button class="option-btn option-single" data-next="step-3" data-progress="35">
+                    <span class="option-text">🌸 18 - 27 anos</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-3" data-progress="35">
+                    <span class="option-text">🌸 28 - 39 anos</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-3" data-progress="35">
+                    <span class="option-text">🌸 40 - 54 anos</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-3" data-progress="35">
+                    <span class="option-text">🌸 54+ anos</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Step 3: Corpo -->
+        <section class="step" id="step-3">
+            <h1 class="question-title">Como está seu <span class="highlight">corpo hoje</span>?</h1>
+            <div class="options-grid">
+                <button class="option-card option-single" data-next="step-4" data-progress="60">
+                    <img src="./assets/images/step2/body-acima.webp" alt="Corpo Médio" class="card-img" loading="lazy">
+                    <span class="card-text">Médio</span>
+                </button>
+                <button class="option-card option-single" data-next="step-4" data-progress="60">
+                    <img src="./assets/images/step2/body-medio.webp" alt="Acima do peso" class="card-img" loading="lazy">
+                    <span class="card-text">Acima do peso</span>
+                </button>
+                <button class="option-card option-single" data-next="step-4" data-progress="60">
+                    <img src="./assets/images/step2/body-sobrepeso.webp" alt="Sobrepeso" class="card-img" loading="lazy">
+                    <span class="card-text">Sobrepeso</span>
+                </button>
+                <button class="option-card option-single" data-next="step-4" data-progress="60">
+                    <img src="./assets/images/step2/body-plus.webp" alt="Plus Size" class="card-img" loading="lazy">
+                    <span class="card-text">Plus Size</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Step 4: Mudança -->
+        <section class="step" id="step-4">
+            <h1 class="question-title">Onde você mais sente que o seu <span class="highlight">corpo mudou</span>?</h1>
+            
+            <div class="split-layout">
+                <div class="split-image">
+                    <img src="./assets/images/step3/woman-fullbody.webp" alt="Mulher de corpo inteiro" class="fullbody-img" loading="lazy">
+                </div>
+                <div class="split-options">
+                    <div class="options-list">
+                        <!-- Multi-select options that store the body part context for the next step -->
+                        <button class="option-btn option-multi" data-body-part="na Papada">
+                            <svg class="option-icon" style="color: var(--primary-orange);" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 3a4 4 0 0 0-4 4v1c0 1-1 2-2 2h-1l-1.5 1.5c-.3.3-.3.8 0 1.1L9 14v1c0 1 1 2 2 2h1a4 4 0 0 0 4-4V7a4 4 0 0 0-4-4z" />
+                                <path d="M9 14.5c.5.8 1.5 1.5 2.5 1.5h1" />
+                            </svg>
+                            <span class="option-text">Papada</span>
+                        </button>
+                        <button class="option-btn option-multi" data-body-part="nos Braços">
+                            <svg class="option-icon" style="color: var(--primary-orange);" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M15 14c.2-1 .7-2 1.5-2.8 1-1 2.5-1.2 3.7-.5 1 .6 1.8 1.8 1.8 3v1c0 2.2-1.8 4-4 4h-2" />
+                                <path d="M6 20h3c2.2 0 4-1.8 4-4v-2c0-2.2-1.8-4-4-4H8c-2 0-3.5 1.5-3.5 3.5v2.5" />
+                                <path d="M13 10c0-2-1.5-4.5-3.5-5.5a2 2 0 0 0-2.5 1l-1 2.5" />
+                            </svg>
+                            <span class="option-text">Braços</span>
+                        </button>
+                        <button class="option-btn option-multi" data-body-part="na Barriga">
+                            <svg class="option-icon" style="color: var(--primary-orange);" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M8 3c.5 3 .5 6 0 9s-.5 6 0 9" />
+                                <path d="M16 3c-.5 2-.8 4-1.2 6-.5 2 .2 4.5 1.2 6.5.8 1.5 1 3 1 4.5" />
+                                <path d="M12 9c1.5 1 2.5 2.5 2.5 4.5s-1 3.5-2.5 4.5" />
+                            </svg>
+                            <span class="option-text">Barriga</span>
+                        </button>
+                        <button class="option-btn option-multi" data-body-part="na Cintura">
+                            <svg class="option-icon" style="color: var(--primary-orange);" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 4c1 2 2 4.5 2 7.5s-1 5.5-2 8.5" />
+                                <path d="M18 4c-1 2-2 4.5-2 7.5s1 5.5 2 8.5" />
+                                <path d="M8 11.5h8" />
+                                <path d="M10 9.5c1 .5 1 1.5 0 2" />
+                            </svg>
+                            <span class="option-text">Cintura</span>
+                        </button>
+                        <button class="option-btn option-multi" data-body-part="nos Glúteos">
+                            <svg class="option-icon" style="color: var(--primary-orange);" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 3v18" />
+                                <path d="M14 3c-.5 2-1 4-1.5 6-.8 3 .2 6 1.5 8.5" />
+                                <path d="M12.5 9c2 1 3.5 3 3.5 5.5s-1.5 4.5-3.5 5.5" />
+                            </svg>
+                            <span class="option-text">Glúteos</span>
+                        </button>
+                        <button class="option-btn option-multi" data-body-part="nas Coxas">
+                            <svg class="option-icon" style="color: var(--primary-orange);" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 3c1 4.5 1.5 9 1 13.5-.2 2-.8 4.5-.5 7.5" />
+                                <path d="M15 3c-1 4.5-1.5 9-1 13.5.2 2 .8 4.5.5 7.5" />
+                                <path d="M12 3v12" />
+                            </svg>
+                            <span class="option-text">Coxas</span>
+                        </button>
+                        <button class="option-btn option-multi" data-body-part="no Corpo Todo">
+                            <svg class="option-icon" style="color: var(--primary-orange);" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="4" r="2" />
+                                <path d="M8 8c1-.5 2-1 4-1s3 .5 4 1l1.5 5.5-2.5.5v5l1.5 4h-2l-1-3-1 3H9.5l1.5-4V15L8.5 14.5z" />
+                            </svg>
+                            <span class="option-text">Corpo Todo</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-container">
+                <button class="btn-primary" id="btn-continue-step-4" data-next="step-5" data-progress="90">Continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 5: Estatística / Intermediário -->
+        <section class="step" id="step-5">
+            <div class="info-icon-wrapper">
+                <div class="info-icon-circle">
+                    <div class="emoji-icon-placeholder info-icon">🤝</div>
+                </div>
+            </div>
+            
+            <h1 class="question-title">Você não está <span class="highlight">sozinha.</span></h1>
+            
+            <div class="stat-card">
+                <h2 class="stat-big">87,4%</h2>
+                <p class="stat-subtitle">das mulheres acima de 40 anos</p>
+                <p class="stat-text">relatam acúmulo de gordura <span class="highlight" id="dynamic-body-part">na Barriga</span> mesmo sem comer muito.</p>
+            </div>
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-6" data-progress="50">Entendi, quero continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 6: Nome -->
+        <section class="step" id="step-6">
+            <h1 class="question-title">Como posso te chamar?</h1>
+            
+            <input type="text" id="user-name-input" class="name-input" placeholder="Seu primeiro nome">
+
+            <div class="action-container" style="margin-top: 10px;">
+                <button class="btn-primary" id="btn-continue-step-6" data-next="step-7" data-progress="60">Continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 7: Incomoda -->
+        <section class="step" id="step-7">
+            <h1 class="question-title"><span class="dynamic-name highlight">Nome</span>, o que mais te incomoda no seu peso hoje?</h1>
+            
+            <div class="options-list">
+                <button class="option-btn-complex option-single" data-next="step-8" data-progress="70">
+                    <i data-lucide="heart-crack" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <div class="complex-text">
+                        <span class="complex-title">Minha autoestima</span>
+                        <span class="complex-subtitle">Me olho no espelho e não me reconheço mais</span>
+                    </div>
+                </button>
+                <button class="option-btn-complex option-single" data-next="step-8" data-progress="70">
+                    <i data-lucide="stethoscope" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <div class="complex-text">
+                        <span class="complex-title">Minha saúde</span>
+                        <span class="complex-subtitle">Sinto que minha saúde está em risco</span>
+                    </div>
+                </button>
+                <button class="option-btn-complex option-single" data-next="step-8" data-progress="70">
+                    <i data-lucide="users" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <div class="complex-text">
+                        <span class="complex-title">Meus relacionamentos</span>
+                        <span class="complex-subtitle">Evito sair, tirar foto ou me encontrar com pessoas</span>
+                    </div>
+                </button>
+                <button class="option-btn-complex option-single" data-next="step-8" data-progress="70">
+                    <i data-lucide="calendar" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <div class="complex-text">
+                        <span class="complex-title">Minha rotina</span>
+                        <span class="complex-subtitle">Não tenho energia pra cuidar da família e de mim mesma</span>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- Step 8: News Ozempic -->
+        <section class="step" id="step-8">
+            <h1 class="question-title">O efeito do Ozempic por R$ 5 ⭐</h1>
+            
+            <img src="./assets/images/step8/entrevista-globo-Cr7zZD5Q.webp" alt="Entrevista Globo Ozempic" class="news-img">
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-9" data-progress="80">Continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 9: Tentou emagrecer -->
+        <section class="step" id="step-9">
+            <h1 class="question-title">Você já tentou <span class="highlight">emagrecer antes</span>?</h1>
+            
+            <div class="options-list">
+                <button class="option-btn option-single" data-next="step-10" data-progress="90">
+                    <i data-lucide="frown" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Sim, várias vezes. Perco e logo ganho de volta</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-10" data-progress="90">
+                    <i data-lucide="meh" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Sim, mas nunca consigo manter</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-10" data-progress="90">
+                    <i data-lucide="sparkles" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Estou tentando pela primeira vez de verdade</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-10" data-progress="90">
+                    <i data-lucide="frown" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Já tentei de tudo e nada funcionou</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Step 10: Resistir -->
+        <section class="step" id="step-10">
+            <div class="emoji-icon-placeholder dna-icon">🧬</div>
+            
+            <h1 class="question-title"><span class="dynamic-name highlight">Nome</span>, seu corpo aprendeu a resistir.</h1>
+            
+            <p class="info-text text-center" style="color: #666; margin-bottom: 20px;">É biologia, não falta de força de vontade.</p>
+            <p class="info-text text-center highlight-dark" style="font-weight: 700; margin-bottom: 30px;">O Segredo da Insulina muda esse sinal por dentro.</p>
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-11" data-progress="100">Entendi, continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 11: Conquistar -->
+        <section class="step" id="step-11">
+            <h1 class="question-title">O que você quer <span class="highlight">conquistar</span>?</h1>
+            <p class="subtitle-text">Selecione todas que se aplicam</p>
+            
+            <div class="options-list">
+                <button class="option-btn option-multi">
+                    <i data-lucide="heart" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Melhorar minha saúde</span>
+                </button>
+                <button class="option-btn option-multi">
+                    <i data-lucide="scale" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Perder peso de verdade</span>
+                </button>
+                <button class="option-btn option-multi">
+                    <i data-lucide="droplet" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Desinchar logo na primeira semana</span>
+                </button>
+                <button class="option-btn option-multi">
+                    <i data-lucide="zap" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Ter mais energia no dia a dia</span>
+                </button>
+                <button class="option-btn option-multi">
+                    <i data-lucide="flower" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Me sentir bem comigo mesma</span>
+                </button>
+            </div>
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-12" data-progress="100">Continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 12: Impede -->
+        <section class="step" id="step-12">
+            <h1 class="question-title">O que mais te impede de emagrecer hoje?</h1>
+            <p class="subtitle-text">Selecione todas que se aplicam</p>
+            
+            <div class="options-list">
+                <button class="option-btn option-multi">
+                    <i data-lucide="receipt" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Já gastei dinheiro e não tive resultado</span>
+                </button>
+                <button class="option-btn option-multi">
+                    <i data-lucide="circle-dollar-sign" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Não tenho condições de pagar o Ozempic</span>
+                </button>
+                <button class="option-btn option-multi">
+                    <i data-lucide="trending-down" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Começo e não consigo manter</span>
+                </button>
+                <button class="option-btn option-multi">
+                    <i data-lucide="coffee" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Sinto fome e acabo cedendo</span>
+                </button>
+                <button class="option-btn option-multi">
+                    <i data-lucide="clock" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Não tenho tempo para dietas</span>
+                </button>
+            </div>
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-13" data-progress="100">Continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 13: Caneta Ozempic -->
+        <section class="step" id="step-13">
+            <div class="emoji-icon-placeholder dna-icon">💉</div>
+            
+            <h1 class="question-title" style="font-size: 20px; color: #000;">A caneta Ozempic custa R$ 1.000 por mês e para de funcionar quando a gente para de usar.</h1>
+            
+            <div class="green-info-box">
+                <p>O <span class="highlight">Código Metabólico 40+</span> faz o mesmo por menos de <span class="highlight">R$5 no mercado</span>.</p>
+                <p class="small-text">Sem ingrediente caro. Sem farmácia. Só o liquidificador.</p>
+            </div>
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-14" data-progress="100">Continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 14: Inchaço -->
+        <section class="step" id="step-14">
+            <h1 class="question-title" style="font-size: 22px;">Você tem inchaço, barriga dura ou digestão lenta com frequência?</h1>
+            
+            <div class="options-list">
+                <button class="option-btn option-single" data-next="step-15" data-progress="100">
+                    <i data-lucide="frown" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Sim, quase todo dia me sinto inchada</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-15" data-progress="100">
+                    <i data-lucide="meh" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Às vezes, especialmente à noite</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-15" data-progress="100">
+                    <i data-lucide="smile" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Raramente</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Step 15: Como Age -->
+        <section class="step" id="step-15">
+            <h1 class="question-title"><span class="dynamic-name highlight">Nome</span>, veja como o Segredo da Insulina age! 🎉</h1>
+            
+            <div class="check-list">
+                <div class="check-list-item">Use ingredientes naturais</div>
+                <div class="check-list-item">1 a 2 vezes ao dia</div>
+                <div class="check-list-item">Receita 100% Natural</div>
+            </div>
+
+            <div class="action-grid">
+                <div class="action-card">
+                    <div class="step-badge">1</div>
+                    <div class="emoji-icon-placeholder">🛑</div>
+                    <h3>Antes</h3>
+                    <p>Metabolismo travado, fome constante 🛑</p>
+                </div>
+                <div class="action-card">
+                    <div class="step-badge">2</div>
+                    <img src="./assets/images/logos/logo-small.png" alt="Código Metabólico 40+" class="placeholder-icon">
+                    <h3>Código Metabólico 40+</h3>
+                    <p>Mistura natural que ativa o sinal de saciedade</p>
+                </div>
+                <div class="action-card">
+                    <div class="step-badge">3</div>
+                    <div class="emoji-icon-placeholder">🔥</div>
+                    <h3>Metabolismo reativado</h3>
+                    <p>Corpo para de segurar gordura 🔥</p>
+                </div>
+                <div class="action-card">
+                    <div class="step-badge">4</div>
+                    <div class="emoji-icon-placeholder">✨</div>
+                    <h3>Corpo responde</h3>
+                    <p>Resultado visível na 1ª semana ✨</p>
+                </div>
+            </div>
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-16" data-progress="100">Entendi! Continuar 🚀</button>
+            </div>
+        </section>
+
+        <!-- Step 16: Altura -->
+        <section class="step" id="step-16">
+            <h1 class="question-title">Qual é sua <span class="highlight">altura</span>?</h1>
+            
+            <div class="number-display">
+                <span id="val-height">165</span><small>cm</small>
+            </div>
+            
+            <div class="controls-row">
+                <button class="circle-btn adjust-btn" data-target="val-height" data-step="-5">-5</button>
+                <button class="circle-btn adjust-btn" data-target="val-height" data-step="-1">-</button>
+                <button class="circle-btn adjust-btn" data-target="val-height" data-step="1">+</button>
+                <button class="circle-btn adjust-btn" data-target="val-height" data-step="5">+5</button>
+            </div>
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-17" data-progress="100">Continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 17: Peso Atual -->
+        <section class="step" id="step-17">
+            <h1 class="question-title">Qual é seu <span class="highlight">peso atual</span>?</h1>
+            
+            <div class="number-display">
+                <span id="val-weight">75</span><small>kg</small>
+            </div>
+            
+            <div class="controls-row">
+                <button class="circle-btn adjust-btn" data-target="val-weight" data-step="-5">-5</button>
+                <button class="circle-btn adjust-btn" data-target="val-weight" data-step="-1">-</button>
+                <button class="circle-btn adjust-btn" data-target="val-weight" data-step="1">+</button>
+                <button class="circle-btn adjust-btn" data-target="val-weight" data-step="5">+5</button>
+            </div>
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-18" data-progress="100">Continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 18: Peso Desejado -->
+        <section class="step" id="step-18">
+            <h1 class="question-title">Qual é seu <span class="highlight">peso desejado</span>?</h1>
+            
+            <div class="number-display">
+                <span id="val-goal">65</span><small>kg</small>
+            </div>
+            
+            <div class="controls-row">
+                <button class="circle-btn adjust-btn" data-target="val-goal" data-step="-5">-5</button>
+                <button class="circle-btn adjust-btn" data-target="val-goal" data-step="-1">-</button>
+                <button class="circle-btn adjust-btn" data-target="val-goal" data-step="1">+</button>
+                <button class="circle-btn adjust-btn" data-target="val-goal" data-step="5">+5</button>
+            </div>
+
+            <div style="text-align: center;">
+                <div class="goal-badge">
+                    Meta: perder <span id="val-diff">10</span> kg 🎯
+                </div>
+            </div>
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-19" data-progress="100">Continuar</button>
+            </div>
+        </section>
+
+        <!-- Step 19: Rotina -->
+        <section class="step" id="step-19">
+            <h1 class="question-title">Como é sua <span class="highlight">rotina diária</span>?</h1>
+            
+            <div class="options-list">
+                <button class="option-btn option-single" data-next="step-20" data-progress="100">
+                    <i data-lucide="building" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Trabalho fora de casa</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-20" data-progress="100">
+                    <i data-lucide="home" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Trabalho em casa / home office</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-20" data-progress="100">
+                    <i data-lucide="users" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Cuido da casa e da família</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-20" data-progress="100">
+                    <i data-lucide="activity" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Tenho uma rotina bastante corrida e irregular</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Step 20: Sono -->
+        <section class="step" id="step-20">
+            <h1 class="question-title">Quantas horas <span class="highlight">você dorme por noite</span>?</h1>
+            
+            <div class="options-list">
+                <button class="option-btn option-single" data-next="step-21" data-progress="100">
+                    <i data-lucide="moon" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Menos de 5h</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-21" data-progress="100">
+                    <i data-lucide="moon" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">5 - 7 horas</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-21" data-progress="100">
+                    <i data-lucide="smile" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">7 - 9 horas</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-21" data-progress="100">
+                    <i data-lucide="cloud-moon" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Mais de 9h</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Step 21: Projeção -->
+        <section class="step" id="step-21">
+            <h1 class="question-title"><span class="dynamic-name highlight">Nome</span>, esse objetivo é totalmente alcançável!</h1>
+            
+            <div class="green-info-box" style="padding-bottom: 15px;">
+                <div class="green-box-flex" style="border: none; background: transparent; padding: 0; margin-bottom: 15px;">
+                    <div class="weight-display">
+                        <span class="val"><span id="proj-weight">75</span>kg</span>
+                        <span class="lbl">hoje</span>
+                    </div>
+                    <div class="arrow-right">→</div>
+                    <div class="weight-display">
+                        <span class="val orange"><span id="proj-goal">65</span>kg</span>
+                        <span class="lbl">sua meta</span>
+                    </div>
+                </div>
+                <div class="inner-goal-badge">
+                    Meta: perder <span id="proj-diff">10</span>kg
+                </div>
+            </div>
+
+            <div class="projection-box">
+                <div class="projection-header">PREVISÃO DE RESULTADO</div>
+                <div id="projection-chart-container" class="projection-chart-container"></div>
+                <div class="projection-footer">
+                    Com o método certo, você pode chegar até <span class="highlight-orange"><span id="proj-extra">63</span>kg</span> — <strong><span id="proj-extra-diff">12</span>kg a menos!</strong>
+                </div>
+            </div>
+
+            <div class="action-container">
+                <button class="btn-primary" data-next="step-22" data-progress="100">VAMOS LÁ</button>
+            </div>
+        </section>
+
+        <!-- Step 22: Compromisso -->
+        <section class="step" id="step-22">
+            <div class="commitment-img-container" style="position: relative; display: inline-block; margin: 0 auto 20px;">
+                <img src="./assets/images/step22/commitment-before-after-DYP9iNat.png" alt="Compromisso" class="commitment-img">
+                <div class="pulse-arrow-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </div>
+            </div>
+            
+            <div class="banner-orange">
+                🎁 PARA LIBERAR SEU PLANO, PRECISO SABER:
+            </div>
+
+            <h1 class="question-title" style="font-size: 20px;">Você se compromete a aplicar <span class="highlight">a rotina</span> por pelo menos 1 semana para poder ver os resultados?</h1>
+            
+            <div class="options-list">
+                <button class="option-btn option-single" data-next="step-23" data-progress="100">
+                    <i data-lucide="heart" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Sim, me comprometo!</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-23" data-progress="100">
+                    <i data-lucide="star" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Quero começar hoje mesmo</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-23" data-progress="100">
+                    <i data-lucide="help-circle" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Ainda tenho algumas dúvidas</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Step 23: Resultado Primeiro -->
+        <section class="step" id="step-23">
+            <h1 class="question-title">Qual resultado você quer ver <span class="highlight">primeiro</span>?</h1>
+            
+            <div class="options-list">
+                <button class="option-btn option-single" data-next="step-24" data-progress="100">
+                    <i data-lucide="heart" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Melhorar minha saúde</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-24" data-progress="100">
+                    <i data-lucide="scale" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Perder peso de verdade</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-24" data-progress="100">
+                    <i data-lucide="droplet" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Desinchar logo na primeira semana</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-24" data-progress="100">
+                    <i data-lucide="zap" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Ter mais energia no dia a dia</span>
+                </button>
+                <button class="option-btn option-single" data-next="step-24" data-progress="100">
+                    <i data-lucide="flower" class="option-icon" style="color: var(--primary-orange);"></i>
+                    <span class="option-text">Me sentir bem comigo mesma</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Step 24: Loading Análise -->
+        <section class="step" id="step-24">
+            <div class="loading-container">
+                <svg class="loading-icon pulse-animation" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--primary-orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 20px; display: block;">
+                    <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                    <path d="M12 6v12"/>
+                    <path d="M8 10c0-2.2 1.8-4 4-4"/>
+                    <path d="M12 18c-2.2 0-4-1.8-4-4"/>
+                    <path d="M16 10c0 2.2-1.8 4-4 4"/>
+                    <path d="M12 6c2.2 0 4 1.8 4 4"/>
+                    <circle cx="12" cy="12" r="1" fill="currentColor"/>
+                    <circle cx="8" cy="10" r="1" fill="currentColor"/>
+                    <circle cx="16" cy="10" r="1" fill="currentColor"/>
+                    <circle cx="12" cy="6" r="1" fill="currentColor"/>
+                    <circle cx="12" cy="18" r="1" fill="currentColor"/>
+                </svg>
+                <h1 class="loading-title">Preparando sua análise, <span class="highlight dynamic-name">Você</span>...</h1>
+                <p class="loading-subtitle">Nosso sistema está processando seus dados</p>
+                
+                <div class="loading-tasks">
+                    <div class="loading-task active" id="task-1">
+                        <div class="task-info">
+                            <svg class="task-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary-orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 3v18"/>
+                                <path d="M6 7h12"/>
+                                <path d="M6 7l-3 6h6l-3-6z"/>
+                                <path d="M18 7l-3 6h6l-3-6z"/>
+                            </svg>
+                            <span>Calculando Faixa de Peso</span>
+                        </div>
+                        <div class="task-progress-bar"><div class="task-progress-fill" id="task-fill-1"></div></div>
+                    </div>
+                    <div class="loading-task pending" id="task-2">
+                        <div class="task-info">
+                            <svg class="task-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary-orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                <line x1="3" y1="10" x2="21" y2="10"/>
+                                <path d="M8 14h.01"/>
+                                <path d="M12 14h.01"/>
+                                <path d="M16 14h.01"/>
+                                <path d="M8 18h.01"/>
+                                <path d="M12 18h.01"/>
+                                <path d="M16 18h.01"/>
+                            </svg>
+                            <span>Avaliando Idade</span>
+                        </div>
+                    </div>
+                    <div class="loading-task pending" id="task-3">
+                        <div class="task-info">
+                            <svg class="task-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary-orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <line x1="12" y1="8" x2="12" y2="12"/>
+                                <line x1="12" y1="16" x2="12.01" y2="16"/>
+                            </svg>
+                            <span>Analisando Alertas</span>
+                        </div>
+                    </div>
+                    <div class="loading-task pending" id="task-4">
+                        <div class="task-info">
+                            <svg class="task-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary-orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <span>Mapeando Benefícios</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main-progress-container-loader">
+                    <div class="main-progress-bar-loader"><div class="main-progress-fill-loader" id="main-loading-fill"></div></div>
+                    <p class="main-progress-text" id="main-loading-text">21% concluído</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 25: Result Screen -->
+        <section class="step" id="step-25">
+            <h1 class="question-title"><span class="dynamic-name highlight">jh</span>, sua análise está pronta.</h1>
+            
+            <!-- Card de Resultado -->
+            <div class="result-score-card">
+                <div class="score-container">
+                    <span class="score-number">27.5</span>
+                    <span class="score-text">Seu IMC: <span class="highlight">Sobrepeso</span></span>
+                </div>
+                <hr class="card-divider">
+                <div class="alert-section">
+                    <p class="alert-title">⚠️ Sinais de alerta identificados:</p>
+                    <ul class="alert-list-red">
+                        <li><span class="red-x">❌</span> Baixa energia</li>
+                        <li><span class="red-x">❌</span> Hormônio da saciedade fora de sincronia</li>
+                        <li><span class="red-x">❌</span> Metabolismo lento</li>
+                        <li><span class="red-x">❌</span> Resistência ao emagrecimento abdominal</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card Verde -->
+            <div class="green-balloon-card">
+                <p>🌿 Resistência ao emagrecimento identificada. Seu corpo adaptou e o <span class="highlight-green-text">Segredo da Insulina</span> muda isso.</p>
+            </div>
+
+            <!-- Benefícios -->
+            <h2 class="benefits-centered-title">Benefícios do <span class="highlight">Segredo da Insulina</span> 👇</h2>
+            <div class="benefits-grid-cards">
+                <div class="benefit-card-bege">
+                    <span class="green-check">✅</span>
+                    <span class="benefit-card-text">Metabolismo reativado</span>
+                </div>
+                <div class="benefit-card-bege">
+                    <span class="green-check">✅</span>
+                    <span class="benefit-card-text">Barriga desinchada nos primeiros dias</span>
+                </div>
+                <div class="benefit-card-bege">
+                    <span class="green-check">✅</span>
+                    <span class="benefit-card-text">Fome controlada sem remédio</span>
+                </div>
+                <div class="benefit-card-bege">
+                    <span class="green-check">✅</span>
+                    <span class="benefit-card-text">Mais energia e Saúde</span>
+                </div>
+                <div class="benefit-card-bege">
+                    <span class="green-check">✅</span>
+                    <span class="benefit-card-text">Sem efeito sanfona</span>
+                </div>
+                <div class="benefit-card-bege">
+                    <span class="green-check">✅</span>
+                    <span class="benefit-card-text">Sobremesas que não travam o resultado</span>
+                </div>
+            </div>
+
+            <!-- Depoimento -->
+            <div class="testimonial-card-rebuilt">
+                <img src="./assets/images/step25/depoimento-antes-depois-CsLdWDkt.jpg" alt="Depoimento Antes e Depois" class="testimonial-img-rebuilt" style="width: 100%; border-radius: 12px; margin-bottom: 15px;">
+                <p class="testimonial-quote-rebuilt">"Perdi 11kg em 5 semanas!"</p>
+                <p class="testimonial-author-rebuilt">Rose, 52 anos - São Paulo</p>
+                <div class="testimonial-stars">★★★★★</div>
+            </div>
+
+            <button class="continue-btn-rebuilt" id="btn-continue-step-25" data-next="step-26" data-progress="100">Continuar</button>
+        </section>
+
+        <!-- Step 26: Testimonials -->
+        <section class="step" id="step-26">
+            <h1 class="question-title">Veja quem já transformou o corpo com o <span class="highlight">Código Metabólico 40+</span></h1>
+            
+            <div class="testimonials-list">
+                <div class="testimonial-card">
+                    <img src="./assets/images/step26/antes-depois-maria-Bjz-z-hL.jpg" alt="Before and After Maria" class="testimonial-img placeholder-img">
+                    <h3 class="loss-amount highlight">-9kg</h3>
+                    <p class="testimonial-quote">"Perdi 5kg em 21 dias. Tive que jogar algumas calças e shorts fora."</p>
+                    <p class="testimonial-author">Maria, 47 anos</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="testimonial-card">
+                    <img src="./assets/images/step26/antes-depois-rosana-BQrEG7CG.jpg" alt="Before and After Rosana" class="testimonial-img placeholder-img">
+                    <h3 class="loss-amount highlight">-7kg</h3>
+                    <p class="testimonial-quote">"Minha pressão normalizou e o médico reduziu meu remédio."</p>
+                    <p class="testimonial-author">Rosana, 52 anos</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="testimonial-card">
+                    <img src="./assets/images/step26/antes-depois-fernanda-DB-hMpea.jpg" alt="Before and After Fernanda" class="testimonial-img placeholder-img">
+                    <h3 class="loss-amount highlight">-11kg</h3>
+                    <p class="testimonial-quote">"Me olhei no espelho e me reconheci de novo."</p>
+                    <p class="testimonial-author">Fernanda, 43 anos</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="testimonial-card">
+                    <img src="./assets/images/step26/antes-depois-4-CXXOM7GR.jpg" alt="Before and After" class="testimonial-img placeholder-img">
+                    <h3 class="loss-amount highlight">-8kg</h3>
+                    <p class="testimonial-quote">"Voltei a ter energia pra cuidar dos meus filhos."</p>
+                    <p class="testimonial-author">Claudia, 38 anos</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+
+            <button class="continue-btn btn-pulse-green" id="btn-continue-step-26" data-next="step-27" data-progress="100">Quero essa transformação</button>
+        </section>
+
+        <!-- Step 27: Loading Rotina -->
+        <section class="step" id="step-27">
+            <div class="loading-container">
+                <div class="orange-banner-large">
+                    <h2>Sua rotina do Código Metabólico 40+ de 21 dias está pronta! 🧠</h2>
+                </div>
+                
+                <div class="arrow-down-icon">⬇️</div>
+
+                <ul class="routine-checklist">
+                    <li class="checked"><span class="check-icon">✅</span> Montando sua rotina de 21 dias</li>
+                    <li class="processing"><span class="hourglass-icon">⏳</span> Personalizando seu Código Metabólico 40+</li>
+                    <li class="pending"><span class="empty-square">⬜</span> Calculando ingredientes e receitas</li>
+                    <li class="pending"><span class="empty-square">⬜</span> Preparando seus bônus exclusivos</li>
+                    <li class="pending"><span class="empty-square">⬜</span> Rotina Pronta</li>
+                </ul>
+
+                <div class="main-progress-container-loader style-orange">
+                    <div class="main-progress-bar-loader"><div class="main-progress-fill-loader" id="routine-loading-fill"></div></div>
+                    <p class="main-progress-text" id="routine-loading-text" style="font-weight: 800; font-size: 16px; margin-top: 10px;">0%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 28: Checkout -->
+        <section class="step" id="step-28">
+            <div class="checkout-header-banner">
+                🔥 Restam 4 vagas de plano para mulheres 40-54 hoje
+            </div>
+            
+            <h1 class="checkout-title"><span class="highlight dynamic-name">Você</span>, sua rotina de 21 dias com Código Metabólico 40+ foi Gerada com Sucesso</h1>
+            <p class="checkout-subtitle">Ele é exclusivo e gerado só uma vez, não saia dessa página para não perder</p>
+
+            <div class="plan-card">
+                <div class="plan-card-header">SEU PLANO EXCLUSIVO<br><strong>21 Dias de Tratamento</strong></div>
+                <div class="plan-card-body">
+                    <div class="plan-milestone">
+                        <div class="emoji-icon-placeholder milestone-icon">🔥</div>
+                        <div>
+                            <strong>EM 7 DIAS</strong><br>
+                            Desincha e vê os primeiros resultados
+                        </div>
+                    </div>
+                    <div class="plan-milestone">
+                        <div class="emoji-icon-placeholder milestone-icon">🔥</div>
+                        <div>
+                            <strong>EM 14 DIAS</strong><br>
+                            Perda de até 5kg
+                        </div>
+                    </div>
+                    <div class="plan-milestone highlight-milestone">
+                        <div class="emoji-icon-placeholder milestone-icon">🏆</div>
+                        <div>
+                            <strong>EM 21 DIAS</strong><br>
+                            Perda de até 12kg <span class="meta-badge">META</span>
+                        </div>
+                    </div>
+                    <div class="plan-expected">
+                        🎯 Resultado esperado: até -12kg em 21 dias
+                    </div>
+                </div>
+            </div>
+
+            <p class="bonus-intro">Você ainda leva <strong>3 bônus</strong> para acelerar seus resultados</p>
+            
+            <div class="bonus-list">
+                <div class="bonus-item">
+                    <div class="emoji-icon-placeholder bonus-icon">🎁</div>
+                    <div>
+                        <strong>Bônus 1: Dicas para acelerar resultado</strong><br>
+                        São dicas que vão aumentar seus resultados em até 30%
+                    </div>
+                </div>
+                <div class="bonus-item">
+                    <div class="emoji-icon-placeholder bonus-icon">🎁</div>
+                    <div>
+                        <strong>Bônus 2: 40 Sobremesas que aceleram o Metabolismo</strong><br>
+                        Você pode comer doces sem problemas
+                    </div>
+                </div>
+                <div class="bonus-item">
+                    <div class="emoji-icon-placeholder bonus-icon">🎁</div>
+                    <div>
+                        <strong>Bônus 3: 20 Shakes Emagrecedores</strong><br>
+                        Vitaminas, shakes e bebidas deliciosas
+                    </div>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <div class="offer-card-header">VEJA<br><strong>Tudo que você terá acesso garantido</strong></div>
+                <div class="offer-card-body">
+                    <ul class="offer-list">
+                        <li>✅ Receitas completas do Código Metabólico 40+</li>
+                        <li>✅ Rotina de 21 dias passo a passo</li>
+                        <li>✅ Acesso ao Aplicativo Exclusivo</li>
+                        <li>✅ Lista completa dos ingredientes</li>
+                        <li>✅ Acesso vitalício ao app</li>
+                        <li>🎁 BÔNUS: Dicas para acelerar resultados</li>
+                        <li>🎁 BÔNUS: 20 Shakes para emagrecer</li>
+                        <li>🎁 BÔNUS: 40 Sobremesas que aceleram metabolismo</li>
+                    </ul>
+                    
+                    <div class="pricing">
+                        <span class="price-old">TUDO ISSO DE R$ 297,90</span>
+                        <span class="price-label">POR APENAS</span>
+                        <span class="price-value">R$ 37</span>
+                        <span class="price-installments">Ou 5x de R$ 8,04</span>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#" class="btn-buy">QUERO COMEÇAR 🤩</a>
+
+            <div class="guarantee-card">
+                <div class="emoji-icon-placeholder guarantee-badge" style="font-size: 48px; text-align: center; margin-bottom: 10px;">💰</div>
+                <h3>Garantia de Reembolso</h3>
+                <p>Todo produto é obrigado a dar no mínimo 7 dias de garantia, porém confiamos tanto na fórmula que oferecemos 30 dias corridos.</p>
+                <p>Ou seja, se você não gostar ou não funcionar pra você, nós reembolsaremos cada centavo que você pagou, sem questionar.</p>
+            </div>
+
+            <div class="faq-section">
+                <h3 class="faq-title">❓ Perguntas Frequentes</h3>
+                
+                <div class="faq-item">
+                    <div class="faq-question">O Segredo da Insulina realmente funciona? 
+                        <svg class="faq-arrow-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div>
+                            <p>Sim. A fórmula é baseada em ingredientes termogênicos comprovados que aceleram o metabolismo e queimam gordura localizada. Milhares de mulheres já comprovaram os resultados em até 30 dias.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Quanto tempo leva para ver resultados? 
+                        <svg class="faq-arrow-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div>
+                            <p>A maioria das mulheres percebe diferença já na primeira semana. Resultados visíveis de perda de peso aparecem entre 7 e 14 dias seguindo o protocolo corretamente.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">É seguro? Tem efeitos colaterais? 
+                        <svg class="faq-arrow-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div>
+                            <p>100% seguro. São ingredientes naturais e caseiros. Não é remédio, não precisa de receita médica e não causa efeitos colaterais.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Como vou receber o protocolo? 
+                        <svg class="faq-arrow-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div>
+                            <p>Imediatamente após o pagamento, você recebe acesso ao aplicativo exclusivo com a receita completa, protocolo de 30 dias e todos os bônus. Acesso vitalício e instantâneo.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">E se não funcionar pra mim? 
+                        <svg class="faq-arrow-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div>
+                            <p>Você tem 30 dias de garantia incondicional. Se não gostar ou não ver resultado, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia. O risco é ZERO.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">O pagamento é seguro? 
+                        <svg class="faq-arrow-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div>
+                            <p>Totalmente. Usamos plataforma de pagamento criptografada, a mesma utilizada por grandes empresas. Seus dados estão 100% protegidos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Preciso comprar ingredientes caros? 
+                        <svg class="faq-arrow-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div>
+                            <p>Não! Todos os ingredientes são baratos e encontrados em qualquer supermercado. Você gasta menos de R$15 por semana.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#" class="btn-buy">QUERO COMEÇAR AGORA! 🔥</a>
+            <p class="secure-payment">🔒 Pagamento 100% seguro • Seus dados estão protegidos</p>
+        </section>
+    </main>
+
+    <script src="./assets/js/quiz.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
